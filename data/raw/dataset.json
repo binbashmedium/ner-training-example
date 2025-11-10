@@ -1,0 +1,2242 @@
+[
+    {
+        "tokens": [
+            "REWE",
+            "MARKT",
+            "Textorstr.",
+            "31",
+            "60594",
+            "Frankfurt"
+        ],
+        "ner_tags": [
+            "STORE",
+            "STORE",
+            "O",
+            "O",
+            "O",
+            "O"
+        ]
+    },
+    {
+        "tokens": [
+            "MARONEN",
+            "BIO"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "3,99"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "KART.",
+            "FESTK.",
+            "BIO"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "2,29"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "LAUCHZWIEBELN"
+        ],
+        "ner_tags": [
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "0,79"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "KAROTTE",
+            "BIO"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "1,69"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "KRAEUT.",
+            "SEITL.",
+            "BIO"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "3,19"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "CHAMP.",
+            "BRAUN",
+            "BIO"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "2,49"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "HAFERDRINK"
+        ],
+        "ner_tags": [
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "1,80"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "2",
+            "Stk"
+        ],
+        "ner_tags": [
+            "ITEM_AMOUNT",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "0,90"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "BIO",
+            "HAFERFLOCKEN"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "0,85"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "SPAGHETTIGER.",
+            "TO"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "3,38"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "2",
+            "Stk"
+        ],
+        "ner_tags": [
+            "ITEM_AMOUNT",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "1,69"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "SUMME",
+            "20,47"
+        ],
+        "ner_tags": [
+            "SUM",
+            "SUM"
+        ]
+    },
+    {
+        "tokens": [
+            "REWE",
+            "MARKT",
+            "Textorstr.",
+            "31",
+            "60594",
+            "Frankfurt"
+        ],
+        "ner_tags": [
+            "STORE",
+            "STORE",
+            "O",
+            "O",
+            "O",
+            "O"
+        ]
+    },
+    {
+        "tokens": [
+            "BANANE",
+            "BANDEROLE"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "1,064",
+            "kg"
+        ],
+        "ner_tags": [
+            "ITEM_AMOUNT",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "1,29",
+            "EUR/kg"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "1,37"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "SCHUPFNUDELN"
+        ],
+        "ner_tags": [
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "2,99"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "APFEL",
+            "BIO"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "2,79"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "BIO",
+            "SPEISEKART."
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "2,39"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "HAFERDRINK"
+        ],
+        "ner_tags": [
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "1,80"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "2",
+            "Stk"
+        ],
+        "ner_tags": [
+            "ITEM_AMOUNT",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "0,90"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "NICE",
+            "RICE",
+            "KOREAN"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "4,79"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "VEG.",
+            "BAMI",
+            "GORENG"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "4,79"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "TK",
+            "BEERENMISCH."
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "3,79"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "BIO",
+            "HAFERFLOCKEN"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "0,85"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "SALBEIBONBON",
+            "ZF"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "1,59"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "MAGEN-GEL"
+        ],
+        "ner_tags": [
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "6,99"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "SPAGHETTIGER.",
+            "TO"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "1,69"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "SAUERKRAUT",
+            "KLASS"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "1,99"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "BRILLENPUTZTUECH"
+        ],
+        "ner_tags": [
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "0,85"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "SUMME",
+            "38,67"
+        ],
+        "ner_tags": [
+            "SUM",
+            "SUM"
+        ]
+    },
+    {
+        "tokens": [
+            "tegut...",
+            "gute",
+            "Lebensmittel",
+            "GmbH",
+            "&",
+            "Co.",
+            "KG",
+            "Mailänder",
+            "Straße",
+            "8",
+            "60598",
+            "Frankfurt",
+            "am",
+            "Main"
+        ],
+        "ner_tags": [
+            "STORE",
+            "STORE",
+            "STORE",
+            "STORE",
+            "STORE",
+            "O",
+            "O",
+            "O",
+            "O",
+            "O",
+            "O",
+            "O",
+            "O",
+            "O"
+        ]
+    },
+    {
+        "tokens": [
+            "BIO",
+            "Tempeh",
+            "Soja"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "3,49"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "Rügenwalder",
+            "Vegan"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "1,99"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "BIO",
+            "tg",
+            "klP",
+            "Aufstrich"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "1,39"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "tg",
+            "dly",
+            "Salat",
+            "Pasta",
+            "Moz"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "3,79"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "Bresco"
+        ],
+        "ner_tags": [
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "2,49"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "BIO",
+            "Tofufilets"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "3,29"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "Physalis",
+            "125",
+            "g"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_AMOUNT",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "2,99"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "BIO",
+            "tegut",
+            "Pausenapfel"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "3,99"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "BIO",
+            "Ingwer"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "0,060",
+            "kg"
+        ],
+        "ner_tags": [
+            "ITEM_AMOUNT",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "9,90",
+            "EUR/kg"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "0,59"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "Summe",
+            "24,01"
+        ],
+        "ner_tags": [
+            "SUM",
+            "SUM"
+        ]
+    },
+    {
+        "tokens": [
+            "Summe",
+            "23,01"
+        ],
+        "ner_tags": [
+            "SUM",
+            "SUM"
+        ]
+    },
+    {
+        "tokens": [
+            "Summe",
+            "45,01"
+        ],
+        "ner_tags": [
+            "SUM",
+            "SUM"
+        ]
+    },
+    {
+        "tokens": [
+            "SUMME",
+            "16,01"
+        ],
+        "ner_tags": [
+            "SUM",
+            "SUM"
+        ]
+    },
+    {
+        "tokens": [
+            "Gesamt",
+            "16,01"
+        ],
+        "ner_tags": [
+            "SUM",
+            "SUM"
+        ]
+    },
+    {
+        "tokens": [
+            "B"
+        ],
+        "ner_tags": [
+            "O"
+        ]
+    },
+    {
+        "tokens": [
+            "A"
+        ],
+        "ner_tags": [
+            "O"
+        ]
+    },
+    {
+        "tokens": [
+            "REWE",
+            "MARKT",
+            "Textorstr.",
+            "31",
+            "60594",
+            "Frankfurt"
+        ],
+        "ner_tags": [
+            "STORE",
+            "STORE",
+            "O",
+            "O",
+            "O",
+            "O"
+        ]
+    },
+    {
+        "tokens": [
+            "TOFU",
+            "NATUR"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "2,19"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "ZWIEBEL",
+            "ROT"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "1,99"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "KNOBLAUCH"
+        ],
+        "ner_tags": [
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "0,99"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "TOMATE",
+            "BIO"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "2",
+            "Stk",
+            "x",
+            "2,99"
+        ],
+        "ner_tags": [
+            "ITEM_AMOUNT",
+            "ITEM_UNIT",
+            "O",
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "5,98"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "HAFERDR.",
+            "GLU."
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "2",
+            "Stk",
+            "x",
+            "1,49"
+        ],
+        "ner_tags": [
+            "ITEM_AMOUNT",
+            "ITEM_UNIT",
+            "O",
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "A"
+        ],
+        "ner_tags": [
+            "O"
+        ]
+    },
+    {
+        "tokens": [
+            "2,98"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "HIMB.",
+            "-HEIDELB.",
+            "MX"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "2,99"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "A"
+        ],
+        "ner_tags": [
+            "O"
+        ]
+    },
+    {
+        "tokens": [
+            "BIO",
+            "HAFERFLOCKEN"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "2",
+            "Stk",
+            "x",
+            "0,85"
+        ],
+        "ner_tags": [
+            "ITEM_AMOUNT",
+            "ITEM_UNIT",
+            "O",
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "1,70"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "BIO",
+            "SOJA",
+            "SAUCE"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "2,99"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "WICK",
+            "BLAU",
+            "OHNE",
+            "Z"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "1,79"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "C"
+        ],
+        "ner_tags": [
+            "O"
+        ]
+    },
+    {
+        "tokens": [
+            "SUMME",
+            "23,60"
+        ],
+        "ner_tags": [
+            "SUM",
+            "SUM"
+        ]
+    },
+    {
+        "tokens": [
+            "Geg.",
+            "VISA",
+            "EUR",
+            "23,60"
+        ],
+        "ner_tags": [
+            "O",
+            "O",
+            "O",
+            "SUM"
+        ]
+    },
+    {
+        "tokens": [
+            "Netto",
+            "Marken-Discount",
+            "60598",
+            "Frankfurt,",
+            "Darmst.",
+            "Landstr.",
+            "104"
+        ],
+        "ner_tags": [
+            "STORE",
+            "STORE",
+            "STORE",
+            "O",
+            "O",
+            "O",
+            "O"
+        ]
+    },
+    {
+        "tokens": [
+            "C"
+        ],
+        "ner_tags": [
+            "O"
+        ]
+    },
+    {
+        "tokens": [
+            "BO-Donut",
+            "Rot",
+            "&",
+            "Gelb",
+            "1ST"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "2",
+            "x",
+            "0,59"
+        ],
+        "ner_tags": [
+            "ITEM_AMOUNT",
+            "O",
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "BO",
+            "Donut",
+            "Vollmilch",
+            "1ST"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "1,18"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "T.A.",
+            "PastaSalatsort.",
+            "ab325g"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "2,99"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "BO-Kuerbiskernbrot",
+            "750g"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "2,49"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "Bio",
+            "BB",
+            "Haferfl.",
+            "zart",
+            "500g"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "0,85"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "BO",
+            "Bio",
+            "Haferdrink",
+            "IL"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "1,09"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "Gut.",
+            "Wieleberwurst",
+            "sort.",
+            "100g"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "1,59"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "2",
+            "x",
+            "1,19"
+        ],
+        "ner_tags": [
+            "ITEM_AMOUNT",
+            "O",
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "Vib.",
+            "Bio",
+            "Shot",
+            "sort.",
+            "95ml"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "2,38"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "Brausetabletten",
+            "17ST",
+            "102g"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_UNIT",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "0,75"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "Uhvega.",
+            "Fle,fr,S.sort.",
+            "200g"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "0,99"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "3",
+            "x",
+            "0,69"
+        ],
+        "ner_tags": [
+            "ITEM_AMOUNT",
+            "O",
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "Kiwi",
+            "Gold",
+            "ST"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "2,07"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "Rabatt"
+        ],
+        "ner_tags": [
+            "O"
+        ]
+    },
+    {
+        "tokens": [
+            "Bio",
+            "Champignon",
+            "250g",
+            "VKE"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_UNIT",
+            "O"
+        ]
+    },
+    {
+        "tokens": [
+            "1,69"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "Pflaumen",
+            "Rose",
+            "500g",
+            "VKE"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_UNIT",
+            "O"
+        ]
+    },
+    {
+        "tokens": [
+            "2,19"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "SUMME",
+            "19,97"
+        ],
+        "ner_tags": [
+            "SUM",
+            "SUM"
+        ]
+    },
+    {
+        "tokens": [
+            "Kartenzahlung",
+            "EUR",
+            "19,97"
+        ],
+        "ner_tags": [
+            "O",
+            "O",
+            "SUM"
+        ]
+    },
+    {
+        "tokens": [
+            "tegut...",
+            "gute",
+            "Lebensmittel",
+            "GmbH",
+            "&",
+            "Co.",
+            "KG",
+            "Mailänder",
+            "Straße",
+            "8",
+            "60598",
+            "Frankfurt",
+            "am",
+            "Main"
+        ],
+        "ner_tags": [
+            "STORE",
+            "STORE",
+            "STORE",
+            "STORE",
+            "O",
+            "O",
+            "O",
+            "O",
+            "O",
+            "O",
+            "O",
+            "O",
+            "O",
+            "O"
+        ]
+    },
+    {
+        "tokens": [
+            "ALDI"
+        ],
+        "ner_tags": [
+            "STORE"
+        ]
+    },
+    {
+        "tokens": [
+            "Barista",
+            "Caffè",
+            "Crema"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "16,99"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "BIO",
+            "Tofu",
+            "Schwarzwald"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "3,49"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "BIO",
+            "tegut",
+            "vegan",
+            "Schupf"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "2",
+            "x",
+            "2,49"
+        ],
+        "ner_tags": [
+            "ITEM_AMOUNT",
+            "O",
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "4,98"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "BIO",
+            "Thür.",
+            "Landg.",
+            "Sauerk"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "1,29"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "Physalis",
+            "125",
+            "g"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_UNIT",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "2,99"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "tg",
+            "Beerencocktail"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "3,99"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "20",
+            "%",
+            "tg",
+            "Beeren"
+        ],
+        "ner_tags": [
+            "O",
+            "O",
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "-0,80"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "Tetesept",
+            "Meerw.",
+            "Nasens"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "3,29"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "Giotto",
+            "Haselnuss"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "1,69"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "Summe",
+            "37,91"
+        ],
+        "ner_tags": [
+            "SUM",
+            "SUM"
+        ]
+    },
+    {
+        "tokens": [
+            "Visa",
+            "37,91"
+        ],
+        "ner_tags": [
+            "O",
+            "SUM"
+        ]
+    },
+    {
+        "tokens": [
+            "Netto",
+            "Marken-Discount",
+            "60598",
+            "Frankfurt",
+            "Darmst.",
+            "Landstr.",
+            "104"
+        ],
+        "ner_tags": [
+            "STORE",
+            "STORE",
+            "O",
+            "O",
+            "O",
+            "O",
+            "O"
+        ]
+    },
+    {
+        "tokens": [
+            "EDEKA"
+        ],
+        "ner_tags": [
+            "STORE"
+        ]
+    },
+    {
+        "tokens": [
+            "Botato",
+            "Kartoffelpuffer",
+            "600g"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "1,79"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "Bio",
+            "Apfelmus",
+            "o.",
+            "Zuckerz.",
+            "360g"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "O",
+            "ITEM_NAME",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "2",
+            "x",
+            "0,85"
+        ],
+        "ner_tags": [
+            "ITEM_AMOUNT",
+            "O",
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "1,29"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "Müller",
+            "Kefir",
+            "mild",
+            "500g"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "2",
+            "x",
+            "1,29"
+        ],
+        "ner_tags": [
+            "ITEM_AMOUNT",
+            "O",
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "2,58"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "EV-Pfand",
+            "0,25",
+            "EUR"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_PRICE",
+            "O"
+        ]
+    },
+    {
+        "tokens": [
+            "0,50"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "OM3",
+            "Zahncreme",
+            "sort.",
+            "125ml"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "1,79"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "GL",
+            "Harzer",
+            "Minis",
+            "sort.",
+            "115g"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "1,19"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "BR",
+            "Jodsalz",
+            "Flourid/Folsae.",
+            "500g"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "0,85"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "GY",
+            "Hummus",
+            "m.",
+            "Topping",
+            "sort.",
+            "175g"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "O",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "1,29"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "Apfel",
+            "Pink",
+            "Lady",
+            "1",
+            "kg"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_AMOUNT",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "2,79"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "Mini",
+            "Paprika",
+            "200g",
+            "Tabaluga"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_UNIT",
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "1,69"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "Snackradieschen"
+        ],
+        "ner_tags": [
+            "ITEM_NAME"
+        ]
+    },
+    {
+        "tokens": [
+            "0,79"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "B"
+        ],
+        "ner_tags": [
+            "O"
+        ]
+    },
+    {
+        "tokens": [
+            "SUMME",
+            "16,11"
+        ],
+        "ner_tags": [
+            "SUM",
+            "SUM"
+        ]
+    },
+    {
+        "tokens": [
+            "Kartenzahlung",
+            "Visa",
+            "Debit",
+            "16,11"
+        ],
+        "ner_tags": [
+            "O",
+            "O",
+            "O",
+            "SUM"
+        ]
+    },
+    {
+        "tokens": [
+            "easy",
+            "Apotheke",
+            "Hedderich",
+            "Str.",
+            "47b",
+            "60594",
+            "Frankfurt"
+        ],
+        "ner_tags": [
+            "STORE",
+            "STORE",
+            "O",
+            "O",
+            "O",
+            "O",
+            "O"
+        ]
+    },
+    {
+        "tokens": [
+            "SIDROGA",
+            "KAMILLENBLUETE",
+            "TEE",
+            "20X1.5g"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "1",
+            "x"
+        ],
+        "ner_tags": [
+            "ITEM_AMOUNT",
+            "O"
+        ]
+    },
+    {
+        "tokens": [
+            "4,41"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "SIDROGA",
+            "THYMIAN",
+            "TEE",
+            "20X1.6g"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "1",
+            "x"
+        ],
+        "ner_tags": [
+            "ITEM_AMOUNT",
+            "O"
+        ]
+    },
+    {
+        "tokens": [
+            "4,55"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "ADDITIVA",
+            "VITAMIN",
+            "C",
+            "1G",
+            "BTA",
+            "20st"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_UNIT",
+            "ITEM_NAME",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "1",
+            "x"
+        ],
+        "ner_tags": [
+            "ITEM_AMOUNT",
+            "O"
+        ]
+    },
+    {
+        "tokens": [
+            "4,40"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "DOPPELHERZ",
+            "VITAMIN",
+            "C+ZINK",
+            "BTA",
+            "15st"
+        ],
+        "ner_tags": [
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_NAME",
+            "ITEM_UNIT"
+        ]
+    },
+    {
+        "tokens": [
+            "1",
+            "x"
+        ],
+        "ner_tags": [
+            "ITEM_AMOUNT",
+            "O"
+        ]
+    },
+    {
+        "tokens": [
+            "2,99"
+        ],
+        "ner_tags": [
+            "ITEM_PRICE"
+        ]
+    },
+    {
+        "tokens": [
+            "Endsumme",
+            "16,35"
+        ],
+        "ner_tags": [
+            "SUM",
+            "SUM"
+        ]
+    },
+    {
+        "tokens": [
+            "Zu",
+            "zahlen",
+            "EUR",
+            "16,35"
+        ],
+        "ner_tags": [
+            "O",
+            "O",
+            "O",
+            "SUM"
+        ]
+    }
+]

@@ -1,0 +1,12 @@
+torch
+transformers
+datasets
+python-doctr
+opencv-python
+pillow
+flask
+pymysql
+paho-mqtt
+flask-cors
+transformers[torch]
+torchvision
