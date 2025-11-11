@@ -1,159 +1,301 @@
 import os
-os.environ["USE_WEASYPRINT"] = "0"
-
-import time
+import json
+from doctr.io import DocumentFile
+from doctr.models import ocr_predictor
 from transformers import AutoTokenizer, AutoModelForTokenClassification
 import torch
 
-from doctr.io import DocumentFile
-import doctr.models as doctr_models
+# ---------------------------------------
+# Pfade & Einstellungen
+# ---------------------------------------
+
+IMG_DIR = "data/pictures"                  # Ordner mit Quittungsbildern
+MODEL_PATH = "trained-receipt-model"               # Dein gespeichertes NER Modell
+
+device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+
+tokenizer = AutoTokenizer.from_pretrained(MODEL_PATH)
+model = AutoModelForTokenClassification.from_pretrained(MODEL_PATH).to(device)
+
+ocr_model = ocr_predictor(pretrained=True)
 
 
-# ---------------------------------------------------
-# CONFIG
-# ---------------------------------------------------
-IMG_DIR = "data/pictures"
-MODEL_PATH = "model"
+# ---------------------------------------
+# OCR Funktion
+# ---------------------------------------
 
-# ---------------------------------------------------
-# OCR SETUP
-# ---------------------------------------------------
-ocr_engine = doctr_models.ocr_predictor(
-    det_arch='db_resnet50',
-    reco_arch='crnn_vgg16_bn',
-    pretrained=True
-)
+import re
+
+PRICE = re.compile(r".*([0-9]+[.,][0-9]{2})(\s?[A-Z])?$")
+HAS_PRICE_NUM = re.compile(r"[0-9]+[.,][0-9]{2}")
+AMOUNT_OR_WEIGHT = re.compile(r".*(\d+[.,]?\d*\s?(kg|g|ml|l|Stk|x|X))$", re.IGNORECASE)
+IGNORE = re.compile(r"^(EC|VISA|EUR|SUMME|TOTAL|BELEG|Karte|Kartenzahlung)$", re.IGNORECASE)
+
+def extract_lines_with_smart_merge(img_path):
+    """OCR → Zeilen → kombiniert zu Artikellisten"""
+
+    doc = DocumentFile.from_images(img_path)
+    result = ocr_model(doc).export()
+
+    raw = []  # (text, y_center)
+
+    # ---- OCR words → Zeilen extrahieren ----
+    for page in result["pages"]:
+        for block in page["blocks"]:
+            for line in block["lines"]:
+                text = " ".join(w["value"] for w in line["words"]).strip()
+                (x0, y0), (x1, y1) = line["geometry"]
+                raw.append((text, (y0 + y1) / 2))
+
+    raw.sort(key=lambda x: x[1])     # sort by y position
+    merged = []
+    current = ""
+
+    def commit():
+        nonlocal current
+        if current.strip():
+            merged.append(current.strip())
+        current = ""
+
+    for text, _ in raw:
+
+        if IGNORE.match(text):
+            commit()
+            merged.append(text)
+            continue
+
+        # Preiszeile (= schließt den Artikel ab)
+        if PRICE.match(text):
+            current = f"{current} {text}".strip()
+            commit()
+            continue
+
+        # Gewicht / Menge → anhängen (nur wenn current noch keinen Preis enthält)
+        if AMOUNT_OR_WEIGHT.match(text):
+            if HAS_PRICE_NUM.search(current):
+                commit()                      # Artikel bereits abgeschlossen
+                current = text                # neuer Artikel beginnt
+            else:
+                current = f"{current} {text}".strip()
+            continue
+
+        # normale Textzeile
+        if current:
+            # Falls aktuelle Zeile bereits Preis enthält → neue Zeile starten
+            if HAS_PRICE_NUM.search(current):
+                commit()
+                current = text
+            else:
+                current = f"{current} {text}".strip()
+        else:
+            current = text
+
+    commit()
+    return merged
 
 
-# ---------------------------------------------------
-# OCR: Wörter + Bounding Boxes holen
-# ---------------------------------------------------
-def run_ocr(image_path):
-    doc = DocumentFile.from_images(image_path)
-    result = ocr_engine(doc)
 
-    words = []
-    for block in result.pages[0].blocks:
-        for line in block.lines:
-            for w in line.words:
-                words.append({
-                    "text": w.value,
-                    "box": w.geometry   # (x0, y0), (x1, y1)
-                })
+def run_ocr(img_path):
+    try:
+        doc = DocumentFile.from_images(img_path)
+        result = ocr_model(doc).export()
+        lines = []
+        for page in result["pages"]:
+            for block in page["blocks"]:
+                for line in block["lines"]:
+                    line_words = [w["value"] for w in line["words"]]  # << hier stehen die Wörter pro Zeile
+                    lines.append(" ".join(line_words))
+        return lines
 
-    return words
+    except Exception as e:
+        print(f"⚠️ OCR Fehler bei {img_path}: {e}")
+        return []
 
 
-# ---------------------------------------------------
-# Wörter zu Zeilen gruppieren (per Y-Koordinate)
-# ---------------------------------------------------
-def group_into_lines(words, y_threshold=0.015):
-    # Y aufsteigend sortieren
-    words = sorted(words, key=lambda x: x["box"][0][1])
+
+# ---------------------------------------
+# Wörter → Zeilen gruppieren (basierend auf Y-Koordinate)
+# ---------------------------------------
+
+import numpy as np
+
+def adaptive_y_threshold(words):
+    """ Dynamischer Schwellenwert anhand der vertikalen Abstände """
+    if len(words) < 3:
+        return 0.02  # fallback
+
+    y_positions = sorted([w["box"][0][1] for w in words])
+
+    distances = [
+        y_positions[i] - y_positions[i - 1]
+        for i in range(1, len(y_positions))
+    ]
+
+    median = sorted(distances)[len(distances) // 2]
+
+    return median * 1.0  # etwas Slack
+
+
+def group_into_lines(words):
+
+    if not words:
+        return []
+
+    # threshold bestimmen
+    y_threshold = adaptive_y_threshold(words)
+
+    # Wörter nach y sortieren
+    words_sorted = sorted(words, key=lambda x: x["box"][0][1])
 
     lines = []
-    current_line = [words[0]]
+    current_line = [words_sorted[0]]
 
-    for w in words[1:]:
+    for w in words_sorted[1:]:
         prev_y = current_line[-1]["box"][0][1]
         cur_y = w["box"][0][1]
 
         if abs(cur_y - prev_y) < y_threshold:
-            current_line.append(w)  # gleiche Zeile
+            current_line.append(w)
         else:
             lines.append(current_line)
             current_line = [w]
 
     lines.append(current_line)
 
-    # innerhalb der Zeile links → rechts sortieren
+    print(f"📐 adaptive y-threshold = {y_threshold:.4f}")
+
+    # Jede Zeile nach X sortieren und Wörter zusammenfügen
     return [
-        [w["text"] for w in sorted(line, key=lambda x: x["box"][0][0])]
+        " ".join(
+            w["text"] for w in sorted(line, key=lambda x: x["box"][0][0])
+        )
         for line in lines
     ]
 
 
-# ---------------------------------------------------
-# NER MODEL LOADING
-# ---------------------------------------------------
-tokenizer = AutoTokenizer.from_pretrained(MODEL_PATH)
-model = AutoModelForTokenClassification.from_pretrained(MODEL_PATH)
 
 
-# ---------------------------------------------------
-# NER AUSFÜHREN AUF ZEILEN
-# ---------------------------------------------------
-def run_ner_on_lines(lines):
-    extracted_items = []
-    total_sum = None
 
-    for tokens in lines:
-        enc = tokenizer(tokens, return_tensors="pt", is_split_into_words=True)
-        pred = torch.argmax(model(**enc).logits, dim=-1)[0]
-        labels = [model.config.id2label[i] for i in pred.tolist()]
+# ---------------------------------------
+# Modell Prediction
+# ---------------------------------------
 
-        # Wenn Zeile kein Item enthält → skip
-        if "ITEM_NAME" not in labels and "SUM" not in labels:
-            continue
+def extract_items_from_lines(lines):
+    items = []
+    current_item = {"name": ""}
 
-        if "SUM" in labels:
-            # letzter Preis in der Zeile wird als SUM interpretiert
-            total_sum = next((tok for tok, lbl in zip(tokens, labels) if lbl == "SUM"), None)
-            continue
+    for line in lines:
+        print(f"\n➡️ MODEL INPUT: \"{line}\"")
 
-        # Werte extrahieren
-        item = {
-            "name": None,
-            "amount": None,
-            "unit": None,
-            "price": None,
-            "total": None,
-        }
+        encoded = tokenizer(
+            line.split(),               # <-- wichtig: echte Wörter behalten!
+            return_tensors="pt",
+            truncation=True,
+            padding="max_length",
+            max_length=64,              # <-- wie von dir gefordert
+            is_split_into_words=True
+        ).to(device)
 
-        for tok, lbl in zip(tokens, labels):
-            if lbl == "ITEM_NAME":
-                item["name"] = tok if item["name"] is None else item["name"] + " " + tok
-            elif lbl == "ITEM_AMOUNT":
-                item["amount"] = tok
-            elif lbl == "ITEM_UNIT":
-                item["unit"] = tok
-            elif lbl == "ITEM_PRICE":
-                # wenn erster PRICE → "price"
-                if item["price"] is None:
-                    item["price"] = tok
+        with torch.no_grad():
+            output = model(**encoded)
+
+        logits = output.logits[0]
+        predictions = torch.argmax(logits, dim=-1).cpu().numpy()
+
+        word_ids = encoded.word_ids()
+        input_ids = encoded["input_ids"][0].cpu().numpy()
+
+        last_word_id = None
+        reconstructed_words = []
+
+        # Mapping: Subtokens wieder in Wörter zusammenbauen
+        for token_id, word_id in zip(input_ids, word_ids):
+            if word_id is None:
+                continue
+
+            token = tokenizer.convert_ids_to_tokens(int(token_id))
+
+            # Word reconstruction: nicht jeden subtoken einzeln verwenden
+            if word_id != last_word_id:
+                reconstructed_words.append(token)
+            else:
+                if token.startswith("##"):
+                    reconstructed_words[-1] += token[2:]
                 else:
-                    # zweiter PRICE → total (falls auf bon vorhanden)
-                    item["total"] = tok
+                    reconstructed_words[-1] += token
 
-        if item["name"]:
-            extracted_items.append(item)
+            last_word_id = word_id
 
-    return extracted_items, total_sum
+        # Jetzt haben wir reconstructed_words (richtige Wörter)
+        for word, pred_id in zip(reconstructed_words, predictions):
+            label = model.config.id2label.get(int(pred_id), "O")
+
+            # Debug-Ausgabe
+            if label != "O":
+                print(f"  🔎 Word: '{word}' → {label}")
+
+            if label == "ITEM_NAME":
+                current_item["name"] += f" {word}"
+
+            elif label == "ITEM_AMOUNT":
+                current_item["amount"] = word
+
+            elif label == "ITEM_UNIT":
+                current_item["unit"] = word
+
+            elif label in ("ITEM_PRICE", "ITEM_TOTAL"):
+                current_item["price"] = word
+
+                # 🟢 Item abschließen
+                current_item["name"] = current_item["name"].strip()
+                items.append(current_item)
+
+                # neues beginnen
+                current_item = {"name": ""}
+
+            elif label == "SUM":
+                current_item["sum"] = word  # für total_sum später
+
+    # letztes offenes Item sichern
+    if current_item.get("name") or current_item.get("price"):
+        current_item["name"] = current_item["name"].strip()
+        items.append(current_item)
+
+    return items
 
 
-# ---------------------------------------------------
-# MAIN LOOP
-# ---------------------------------------------------
+
+# ---------------------------------------
+# MAIN Pipeline
+# ---------------------------------------
+
 if __name__ == "__main__":
-    print("\n📄 Starte OCR + NER Pipeline...")
 
-    for file in os.listdir(IMG_DIR):
-        if not file.lower().endswith((".png", ".jpg", ".jpeg")):
+    for filename in os.listdir(IMG_DIR):
+        if not filename.lower().endswith((".png", ".jpg", ".jpeg", ".bmp")):
             continue
 
-        img_path = os.path.join(IMG_DIR, file)
-        print(f"\n🖼 Datei: {file}")
+        img_path = os.path.join(IMG_DIR, filename)
+        print(f"📄 Verarbeite: {filename}")
 
-        start = time.time()
-        words = run_ocr(img_path)
-        lines = group_into_lines(words)
-        items, total_sum = run_ner_on_lines(lines)
-        runtime = time.time() - start
+        lines = extract_lines_with_smart_merge(img_path)
+        for l in lines:
+            print(l)
+        if not lines:
+            print("⚠️ Keine OCR Wörter erkannt — Bild wird übersprungen.")
+            continue
 
-        result = {
-            "items": items,
-            "total_sum": total_sum
+
+        items = extract_items_from_lines(lines)
+
+         #Summen optional aus den erkannten Items berechnen
+       total_sum = sum(float(i.get("total", 0)) for i in items if i.get("total"))
+
+        receipt_json = {
+           "items": items,
+            "total_sum": f"{total_sum:.2f}"
         }
 
-        print(result)
-        print(f"\n⏱ Gesamtzeit: {runtime:.2f}s")
+       print(json.dumps(receipt_json, indent=2, ensure_ascii=False))
+       print("-" * 60)
+
